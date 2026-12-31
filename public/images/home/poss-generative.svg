@@ -1,0 +1,40 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#0B162C"/>
+  <defs>
+    <radialGradient id="genGlowA" cx="35%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0B162C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="genGlowB" cx="72%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0B162C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="genGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#genGrid)"/>
+  <rect width="800" height="500" fill="url(#genGlowA)"/>
+  <rect width="800" height="500" fill="url(#genGlowB)"/>
+  <!-- Layered generative architectural cards -->
+  <g transform="rotate(-8 280 250)">
+    <rect x="150" y="135" width="240" height="220" rx="16" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="176" y="165" width="120" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.22"/>
+    <rect x="176" y="190" width="188" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="176" y="210" width="160" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="176" y="245" width="188" height="82" rx="10" fill="#1D4ED8" fill-opacity="0.32" stroke="#60A5FA" stroke-opacity="0.4"/>
+  </g>
+  <g transform="rotate(6 490 250)">
+    <rect x="380" y="120" width="265" height="250" rx="16" fill="#0F1E3A" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.5"/>
+    <!-- Abstract geometric wave composition -->
+    <rect x="408" y="148" width="210" height="132" rx="10" fill="#11203D"/>
+    <path d="M408 242C445 198 475 268 518 214C554 168 588 228 618 190V280H408V242Z" fill="#1D4ED8" fill-opacity="0.55"/>
+    <path d="M408 258C448 224 484 276 528 232C560 198 594 242 618 214V280H408V258Z" fill="#60A5FA" fill-opacity="0.35"/>
+    <circle cx="468" cy="182" r="14" fill="#93C5FD" fill-opacity="0.8"/>
+    <rect x="408" y="302" width="136" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="408" y="324" width="190" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.16"/>
+  </g>
+  <!-- Crisp spark geometry -->
+  <path d="M366 96L373 117L394 124L373 131L366 152L359 131L338 124L359 117L366 96Z" fill="#60A5FA"/>
+  <path d="M674 148L678 160L690 164L678 168L674 180L670 168L658 164L670 160L674 148Z" fill="#93C5FD" fill-opacity="0.85"/>
+</svg>

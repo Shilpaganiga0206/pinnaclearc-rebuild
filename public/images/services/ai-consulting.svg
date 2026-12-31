@@ -1,0 +1,19 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0B162C"/>
+  <defs>
+    <radialGradient id="g5" cx="65%" cy="35%" r="55%"><stop offset="0%" stop-color="#004AAD" stop-opacity="0.48"/><stop offset="100%" stop-color="#0B162C" stop-opacity="0"/></radialGradient>
+    <pattern id="p5" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#p5)"/><rect width="800" height="600" fill="url(#g5)"/>
+  <rect x="115" y="120" width="570" height="360" rx="16" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <!-- Strategic roadmap milestones -->
+  <path d="M175 340 L315 275 L465 235 L615 170" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="175" cy="340" r="14" fill="#17305E" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="315" cy="275" r="14" fill="#17305E" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="465" cy="235" r="14" fill="#17305E" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="615" cy="170" r="18" fill="#ED1C24" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="145" y="382" width="120" height="58" rx="8" fill="#17305E"/>
+  <rect x="285" y="382" width="120" height="58" rx="8" fill="#17305E"/>
+  <rect x="425" y="382" width="120" height="58" rx="8" fill="#17305E"/>
+  <rect x="565" y="382" width="90" height="58" rx="8" fill="#004AAD"/>
+</svg>

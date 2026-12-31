@@ -1,0 +1,29 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0B162C"/>
+  <defs>
+    <radialGradient id="hcGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0B162C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hcGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#hcGrid)"/>
+  <rect width="800" height="600" fill="url(#hcGlow)"/>
+  <!-- Patient portal frame -->
+  <rect x="135" y="100" width="530" height="400" rx="22" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="175" y="145" width="210" height="128" rx="14" fill="#0B162C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <!-- Medical cross accent -->
+  <rect x="266" y="177" width="28" height="64" rx="6" fill="#1D4ED8"/>
+  <rect x="248" y="195" width="64" height="28" rx="6" fill="#1D4ED8"/>
+  <!-- Health timeline bars -->
+  <rect x="415" y="152" width="210" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="415" y="180" width="160" height="10" rx="5" fill="#60A5FA" fill-opacity="0.6"/>
+  <rect x="415" y="206" width="190" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
+  <rect x="415" y="232" width="132" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
+  <!-- Heartbeat / analytics pulse line -->
+  <rect x="175" y="305" width="450" height="150" rx="14" fill="#0B162C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <path d="M210 388 H315 L340 342 L375 428 L412 328 L442 405 L465 388 H590" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="412" cy="328" r="6" fill="#FFFFFF"/>
+</svg>

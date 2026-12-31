@@ -1,0 +1,28 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F1F5F9"/>
+  <defs>
+    <pattern id="hcDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#0B162C" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#hcDots)"/>
+  <rect x="110" y="96" width="580" height="408" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="150" y="138" width="248" height="324" rx="16" fill="#0B162C"/>
+  <!-- Diagnostic circular scan -->
+  <circle cx="274" cy="264" r="78" stroke="#60A5FA" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="274" cy="264" r="52" stroke="#3B82F6" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M274 234V294M244 264H304" stroke="#60A5FA" stroke-width="6" stroke-linecap="round"/>
+  <rect x="184" y="384" width="180" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="210" y="410" width="128" height="8" rx="4" fill="#60A5FA" fill-opacity="0.65"/>
+  <!-- Right clinical insights cards -->
+  <rect x="430" y="138" width="220" height="94" rx="14" fill="#F7F8FC" stroke="#E2E8F0"/>
+  <rect x="454" y="164" width="84" height="10" rx="5" fill="#1D4ED8"/>
+  <rect x="454" y="188" width="160" height="8" rx="4" fill="#94A3B8" fill-opacity="0.6"/>
+  <rect x="454" y="206" width="112" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="430" y="253" width="220" height="94" rx="14" fill="#F7F8FC" stroke="#E2E8F0"/>
+  <rect x="454" y="279" width="72" height="10" rx="5" fill="#0B162C"/>
+  <rect x="454" y="303" width="164" height="8" rx="4" fill="#94A3B8" fill-opacity="0.6"/>
+  <rect x="454" y="321" width="126" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="430" y="368" width="220" height="94" rx="14" fill="#0B162C"/>
+  <path d="M456 426L496 402L534 414L582 388L624 404" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" fill="#0F1E3A"/>
+  <defs>
+    <radialGradient id="evGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0F1E3A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="evGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="560" fill="url(#evGrid)"/>
+  <rect width="960" height="560" fill="url(#evGlow)"/>
+  <!-- Outer EV charging rings -->
+  <circle cx="480" cy="280" r="210" stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="480" cy="280" r="158" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 10"/>
+  <!-- Center battery architecture cell -->
+  <rect x="330" y="180" width="300" height="200" rx="22" fill="#0B162C" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="630" y="246" width="22" height="68" rx="6" fill="#60A5FA"/>
+  <!-- Energy bars inside battery -->
+  <rect x="362" y="212" width="46" height="136" rx="8" fill="#1D4ED8"/>
+  <rect x="424" y="212" width="46" height="136" rx="8" fill="#2563EB"/>
+  <rect x="486" y="212" width="46" height="136" rx="8" fill="#3B82F6"/>
+  <rect x="548" y="212" width="46" height="136" rx="8" fill="#60A5FA"/>
+  <!-- High-contrast electric bolt overlay -->
+  <path d="M494 218L442 292H482L466 348L518 274H478L494 218Z" fill="#FFFFFF"/>
+  <!-- V2X telemetry nodes -->
+  <g stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5">
+    <line x1="150" y1="135" x2="330" y2="230"/>
+    <line x1="810" y1="135" x2="630" y2="230"/>
+    <line x1="150" y1="425" x2="330" y2="330"/>
+    <line x1="810" y1="425" x2="630" y2="330"/>
+  </g>
+  <rect x="86" y="102" width="128" height="64" rx="12" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="108" y="124" width="60" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="108" y="140" width="84" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="746" y="102" width="128" height="64" rx="12" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="768" y="124" width="54" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="768" y="140" width="84" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="86" y="394" width="128" height="64" rx="12" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="108" y="416" width="66" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="108" y="432" width="84" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="746" y="394" width="128" height="64" rx="12" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="768" y="416" width="60" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="768" y="432" width="84" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+</svg>

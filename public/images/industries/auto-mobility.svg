@@ -1,0 +1,39 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F1F5F9"/>
+  <defs>
+    <pattern id="mobGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0B162C" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#mobGrid)"/>
+  <!-- Connected V2X network hub -->
+  <circle cx="400" cy="300" r="190" stroke="#1D4ED8" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="400" cy="300" r="125" stroke="#0B162C" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- Connecting routes -->
+  <g stroke="#1D4ED8" stroke-width="2" stroke-opacity="0.55">
+    <line x1="180" y1="180" x2="400" y2="300"/>
+    <line x1="620" y1="180" x2="400" y2="300"/>
+    <line x1="165" y1="425" x2="400" y2="300"/>
+    <line x1="635" y1="425" x2="400" y2="300"/>
+  </g>
+  <!-- Outer cards -->
+  <rect x="115" y="128" width="130" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="135" y="152" width="60" height="8" rx="4" fill="#1D4ED8"/>
+  <rect x="135" y="170" width="90" height="6" rx="3" fill="#94A3B8"/>
+
+  <rect x="555" y="128" width="130" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="575" y="152" width="54" height="8" rx="4" fill="#0B162C"/>
+  <rect x="575" y="170" width="88" height="6" rx="3" fill="#94A3B8"/>
+
+  <rect x="105" y="400" width="136" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="125" y="424" width="66" height="8" rx="4" fill="#0B162C"/>
+  <rect x="125" y="442" width="92" height="6" rx="3" fill="#94A3B8"/>
+
+  <rect x="559" y="400" width="136" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="579" y="424" width="62" height="8" rx="4" fill="#1D4ED8"/>
+  <rect x="579" y="442" width="92" height="6" rx="3" fill="#94A3B8"/>
+
+  <!-- Center core EV energy node -->
+  <circle cx="400" cy="300" r="64" fill="#0B162C"/>
+  <path d="M408 262 L378 306 H400 L392 338 L422 294 H400 L408 262 Z" fill="#60A5FA"/>
+</svg>

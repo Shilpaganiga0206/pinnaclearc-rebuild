@@ -1,0 +1,58 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0B162C"/>
+  <defs>
+    <radialGradient id="eduGlow" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0B162C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="eduGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#eduGrid)"/>
+  <rect width="800" height="600" fill="url(#eduGlow)"/>
+
+  <!-- Main LMS dashboard frame -->
+  <rect x="110" y="95" width="580" height="390" rx="16" fill="#11203D" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="110" y="95" width="580" height="44" rx="16" fill="#13264B"/>
+  <circle cx="142" cy="117" r="5" fill="#ED1C24"/>
+  <circle cx="162" cy="117" r="5" fill="#F59E0B"/>
+  <circle cx="182" cy="117" r="5" fill="#10B981"/>
+  <rect x="230" y="110" width="220" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.14"/>
+
+  <!-- Left course module cards -->
+  <rect x="140" y="165" width="220" height="130" rx="12" fill="#17305E" stroke="#60A5FA" stroke-opacity="0.35"/>
+  <rect x="162" y="188" width="120" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="162" y="210" width="170" height="8" rx="4" fill="#93C5FD" fill-opacity="0.5"/>
+  <rect x="162" y="228" width="140" height="8" rx="4" fill="#93C5FD" fill-opacity="0.35"/>
+  <rect x="162" y="256" width="176" height="10" rx="5" fill="#0B162C"/>
+  <rect x="162" y="256" width="132" height="10" rx="5" fill="#3B82F6"/>
+
+  <rect x="140" y="315" width="220" height="140" rx="12" fill="#13264B" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="180" cy="360" r="18" fill="#1D4ED8" fill-opacity="0.45" stroke="#60A5FA" stroke-width="1.5"/>
+  <path d="M174 353 L189 360 L174 367 Z" fill="#FFFFFF"/>
+  <rect x="212" y="348" width="120" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.75"/>
+  <rect x="212" y="366" width="90" height="8" rx="4" fill="#93C5FD" fill-opacity="0.45"/>
+  <rect x="162" y="402" width="176" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="162" y="420" width="130" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+
+  <!-- Right adaptive analytics & progress panel -->
+  <rect x="385" y="165" width="275" height="290" rx="12" fill="#0F1E3A" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <rect x="410" y="190" width="145" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="410" y="212" width="100" height="8" rx="4" fill="#60A5FA" fill-opacity="0.55"/>
+
+  <!-- Progress curve -->
+  <path d="M412 340 C455 335, 480 280, 522 275 C565 270, 595 230, 632 215" stroke="#60A5FA" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="412" cy="340" r="6" fill="#FFFFFF"/>
+  <circle cx="522" cy="275" r="6" fill="#FFFFFF"/>
+  <circle cx="632" cy="215" r="8" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.5"/>
+
+  <!-- Metric pills -->
+  <rect x="410" y="378" width="105" height="52" rx="8" fill="#17305E"/>
+  <rect x="424" y="392" width="52" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="424" y="410" width="74" height="6" rx="3" fill="#93C5FD" fill-opacity="0.5"/>
+
+  <rect x="530" y="378" width="105" height="52" rx="8" fill="#17305E"/>
+  <rect x="544" y="392" width="58" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="544" y="410" width="74" height="6" rx="3" fill="#93C5FD" fill-opacity="0.5"/>
+</svg>

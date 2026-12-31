@@ -1,0 +1,36 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0B162C"/>
+  <defs>
+    <radialGradient id="autoGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0B162C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="autoGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#autoGrid)"/>
+  <rect width="800" height="600" fill="url(#autoGlow)"/>
+  <!-- Sensor sweep arcs -->
+  <path d="M210 215 A220 220 0 0 1 590 215" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <path d="M265 250 A155 155 0 0 1 535 250" stroke="#60A5FA" stroke-opacity="0.38" stroke-width="1.5"/>
+  <path d="M320 285 A95 95 0 0 1 480 285" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- Stylized minimal vehicle silhouette -->
+  <path d="M185 390 L225 315 C240 286 266 272 298 272 H495 C528 272 558 286 582 315 L625 360 C642 366 655 382 655 400 V420 H165 V406 C165 397 174 390 185 390 Z" fill="#11203D" stroke="#60A5FA" stroke-width="2.5"/>
+  <path d="M268 318 L295 292 H478 C502 292 522 301 538 318 Z" fill="#1D4ED8" fill-opacity="0.45" stroke="#93C5FD" stroke-opacity="0.6"/>
+  <!-- Wheels -->
+  <circle cx="272" cy="422" r="42" fill="#0B162C" stroke="#93C5FD" stroke-width="3"/>
+  <circle cx="272" cy="422" r="16" fill="#1D4ED8"/>
+  <circle cx="540" cy="422" r="42" fill="#0B162C" stroke="#93C5FD" stroke-width="3"/>
+  <circle cx="540" cy="422" r="16" fill="#1D4ED8"/>
+  <!-- Road / telemetry lines -->
+  <line x1="90" y1="464" x2="710" y2="464" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <line x1="160" y1="490" x2="290" y2="490" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="2"/>
+  <line x1="340" y1="490" x2="490" y2="490" stroke="#60A5FA" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Connected nodes -->
+  <circle cx="215" cy="195" r="6" fill="#60A5FA"/>
+  <circle cx="400" cy="122" r="7" fill="#FFFFFF"/>
+  <circle cx="585" cy="195" r="6" fill="#60A5FA"/>
+  <line x1="215" y1="195" x2="400" y2="122" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.5"/>
+  <line x1="400" y1="122" x2="585" y2="195" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
